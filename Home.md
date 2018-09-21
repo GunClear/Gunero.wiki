@@ -23,7 +23,7 @@ which mitigates collusion of the authorities and increases transparency of opera
 
 Gunero leverages ParityTech's [Substrate](https://github.com/paritytech/substrate) project as the
 basis for it's client, which is written in rust.
-It implements a custom state transition object and transaction structure
+It implements a custom state transition object and [transaction structure](Transactions)
 which is informed heavily from [Zcash](https://github.com/zcash/zcash)
 and ParityTech's [Proof of Authority]() consensus method.
 It's I2P implementation is informed heavily from the [Kovri](https://github.com/monero-project/kovri) project,
