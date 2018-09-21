@@ -1,9 +1,6 @@
-Welcome to the Gunero wiki!
-
-
 # Merkle tree representation of arbitrary data
 
-[https://en.wikipedia.org/wiki/Merkle_tree](Merkle trees) are specific data structures with hierarchical flow of information, with non-unique leaves containing information, non-unique branches connecting other leaves and branches, and a unique root that represents the tree as a whole. Merkle trees have historically been used for simple binary information, such as whether or not a particular key (or its hash) is stored inside the data structure.
+[Merkle trees](https://en.wikipedia.org/wiki/Merkle_tree) are specific data structures with hierarchical flow of information, with non-unique leaves containing information, non-unique branches connecting other leaves and branches, and a unique root that represents the tree as a whole. Merkle trees have historically been used for simple binary information, such as whether or not a particular key (or its hash) is stored inside the data structure.
 
 Special extensions of Merkle trees have held more abstract data, such as a proof of relationship between hashes of data membership within the tree. We can call these Data Merkle trees (DMT).
 
