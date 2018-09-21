@@ -9,7 +9,7 @@ Special extensions of Merkle trees have held more abstract data, such as a proof
 
 A subset of Merkle trees is the Sparse Merkle tree (SMT). SMTs are structured in a specific structural order than allows for quick sorting of data elements by specific forward and backward paths. Simplified, the SMT leaf value describes the methods for traveling to and from the leaf and the root. This has the advantage of the SMT guaranteeing uniqueness of all leaves and branches and being able to represent massive amount of data succinctly due to most leaves not being included in the tree.
 
-Gunero will use a unique Merkle tree that is a composite of both SMT and DMT. The base of the tree with the SMT root with the leaves of the SMT being the roof of a DMT of the data structures that unique user information.
+Gunero will use a unique Merkle tree that is a composite of both SMT and DMT. The base of the tree with the SMT root with the leaves of the SMT being the root of a DMT of the unique data structures that hold user information.
 
 SMT structure:
 1. SMT root
