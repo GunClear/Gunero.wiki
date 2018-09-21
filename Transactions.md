@@ -1,4 +1,4 @@
-# Transaction Structure
+# Transactions in Gunero
 
 ## Overview
 
