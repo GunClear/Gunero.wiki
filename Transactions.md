@@ -20,6 +20,7 @@ Read more about them [here]() and [here]()
 
 | Name | Data-size (bytes) | Description |
 | --- | --- |:--- |
+| Transaction Version | W | Version of the transaction's layout. Used to determine consensus rule version |
 | Token ID | 32 | The `sha256` hash of the firearm's serial number and the tokenization `nonce` |
 | Inclusion Proof Merkle Root | 32 | The root of the tree used to validate sender and receiver's inclusion in the public list. NOTE: Both sender and receiver use same root hash |
 | Sender Status | 1 | The current status of the sender in the public list |
@@ -28,3 +29,9 @@ Read more about them [here]() and [here]()
 | Receiver Inclusion Witness | X | The witness data to show that the receiver is able to perform a transaction |
 | Token Spend Witness | Y | The witness generated from the proof of ability to spend the token |
 | Receiver Proving key | Z | The proving necessary to show the receiver can spend the token in the next transaction. NOTE: Replaces previous proving key for token upon confirmation |
+
+## Caveats
+
+There are some caveats to a Gunero transaction:
+1. There are no fees charged. Hence where there is no space for them
+2. There is no ability to join or split tokens. That option is not included.
