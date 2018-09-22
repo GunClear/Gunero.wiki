@@ -35,3 +35,5 @@ Read more about them [here]() and [here]()
 There are some caveats to a Gunero transaction:
 1. There are no fees charged. Hence where there is no space for them
 2. There is no ability to join or split tokens. That option is not included.
+3. A transaction is not considered final until it has been included in a block.
+At that point, the database will reflect an update of the Token ID to the new Proving Key
