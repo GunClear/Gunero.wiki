@@ -13,7 +13,7 @@ an acceptable balance of censorship-resistance to speed.
 Transfers are further secured through the use of I2P networking stack (MVP Only).
 
 Gunero is a Plasma chain, meaning that it has a bridge connection to it's host chain,
-which is maintained using the [PlasmaRifle](https://github.com/GunClear/PlasmaRifle/wiki) project.
+which is maintained using the [PlasmaRifle](https://github.com/GunClear/PlasmaRifle) project.
 The PlasmaRifle library is a plugin to Gunero, which tracks token and whitelist status
 on the host chain, which Gunero uses to manage it's transaction validation and token database operations.
 PlasmaRifle is therefore the upstream ledger of ultimate truth for tokens in the GunClear network,
@@ -23,8 +23,9 @@ which mitigates collusion of the authorities and increases transparency of opera
 
 Gunero leverages ParityTech's [Substrate](https://github.com/paritytech/substrate) project as the
 basis for it's client, which is written in rust.
-It implements a custom state transition object and [transaction structure](Transactions)
-which is informed heavily from [Zcash](https://github.com/zcash/zcash)
+It implements a custom state transition object and transaction structure
+(as discussed in our [Yellowpaper](https://github.com/GunClear/Yellowpaper))
+which is informed heavily from [Zcash](https://github.com/zcash/zcash),
 and ParityTech's [Proof of Authority]() consensus method.
 It's I2P implementation is informed heavily from the [Kovri](https://github.com/monero-project/kovri) project,
 re-written in Rust (MVP Only).
